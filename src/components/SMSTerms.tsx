@@ -70,10 +70,32 @@ const SMSTerms = () => {
           </p>
           <h3>How to Opt In</h3>
           <p>
-            When submitting a service request through a dealership's online form
-            (powered by Opervia), you will see an SMS consent checkbox. By checking
-            this box, you expressly consent to receive recurring automated SMS
-            messages related to your service request. The checkbox discloses the
+            You can opt in by signing up through the text-updates sign-up form on a
+            dealership's website or from a link the dealership emails you. The form
+            discloses the brand name, message purpose, message frequency, data rates,
+            STOP/HELP instructions, and links to these <a href="/sms-terms">SMS Terms</a> and
+            our <a href="/privacy-policy">Privacy Policy</a>.
+          </p>
+          <div className="opt-in-screenshot">
+            <img
+              src="/images/opervia_sms_optin_screenshot.png"
+              alt="Screenshot of the text updates sign-up form, showing the SMS consent checkbox with disclosure of brand name, message purpose, frequency, data rates notice, STOP/HELP instructions, and links to SMS Terms and Privacy Policy"
+            />
+            <p className="screenshot-caption">
+              SMS consent checkbox as displayed on the text updates sign-up form
+            </p>
+          </div>
+          <p>
+            <strong>Confirmation message:</strong> Signing up through the text-updates
+            form sends one automated confirmation text that includes the brand name, a
+            description of the service, message frequency disclosure, message and data
+            rates notice, and opt-out instructions (reply STOP to unsubscribe).
+          </p>
+          <p>
+            You can also opt in by checking the SMS consent box when submitting a
+            service request through a dealership's online form (powered by Opervia).
+            By checking this box, you expressly consent to receive recurring automated
+            SMS messages related to your service request. The checkbox discloses the
             brand name, message purpose, message frequency, data rates, STOP/HELP
             instructions, and links to these <a href="/sms-terms">SMS Terms</a> and
             our <a href="/privacy-policy">Privacy Policy</a>.
@@ -88,17 +110,22 @@ const SMSTerms = () => {
             </p>
           </div>
           <p>
-            <strong>Confirmation message:</strong> Upon opting in, you will receive an
-            automated confirmation message that includes the brand name, a description
-            of the service, message frequency disclosure, message and data rates notice,
-            and opt-out instructions (reply STOP to unsubscribe).
+            Checking the consent box on a request form does not send a separate
+            confirmation text.
           </p>
           <h3>Message Types &amp; Frequency</h3>
           <p>
-            Messages include service status updates, appointment reminders, and service
-            completion alerts. Messages are only sent in direct response to your service
-            requests and related follow-ups. Message frequency varies based on your
-            activity. No marketing, promotional, or unsolicited messages are sent.
+            Messages include service status updates, appointment reminders, quotes and
+            approvals, and service completion alerts. Messages relate to your service
+            requests, quotes and approvals with the dealership. Message frequency varies
+            based on your activity. No marketing, promotional, or unsolicited messages
+            are sent.
+          </p>
+          <h3>Separate Programs</h3>
+          <p>
+            The Parts Lookup SMS service and the Service Request Notifications service
+            are opted in to and out of separately. Where a dealership has a separate
+            parts line, replying STOP to a line ends only that line's program.
           </p>
         </section>
 
@@ -122,8 +149,9 @@ const SMSTerms = () => {
             You can cancel the SMS service at any time by texting <strong>STOP</strong> to
             any message you receive from us. After you send the message "STOP", we will
             send you an SMS message to confirm that you have been unsubscribed. After this,
-            you will no longer receive SMS messages from us. If you want to join again,
-            use the web form on your dealership's site to re-subscribe.
+            you will no longer receive SMS messages from that number. If a dealership uses
+            separate numbers for different programs, see Separate Programs above. If you want to join again,
+            text START to the number you opted out of, or use the web form on your dealership's site to re-subscribe.
           </p>
         </section>
 
