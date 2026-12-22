@@ -110,8 +110,11 @@ const SMSTerms = () => {
             </p>
           </div>
           <p>
-            Checking the consent box on a request form does not send a separate
-            confirmation text.
+            Checking the consent box on a request form sends one automated
+            confirmation text that includes the dealership's name, a description of
+            the messages, message frequency disclosure, message and data rates
+            notice, and HELP and opt-out instructions (reply STOP to unsubscribe).
+            It is sent once, the first time you consent.
           </p>
           <h3>Message Types &amp; Frequency</h3>
           <p>
